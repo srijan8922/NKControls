@@ -1,0 +1,4 @@
+CPRog Log Messages - info@commonplacerobotics.de  2025-11-20 18:18:52,466 [1] INFO  NKcontrols.MainForm - NKcontrolsApp CRI test client
+2025-11-20 18:18:56,340 [1] INFO  NKcontrols.HardwareProtocolClient - Stopping CRI communication.
+2025-11-20 18:18:56,340 [1] INFO  NKcontrols.HardwareProtocolClient - CRI communication stopped.
+CPRog Log Messages - info@commonplacerobotics.de  
